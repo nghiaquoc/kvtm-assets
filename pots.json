@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "source": "KVTM approved game-art pot designs",
+  "note": "Every pot remains static. Pot types 1-4 have no animation or light effects. Effects 5-12 increase in complexity. Stars 1-10 are independent of type.",
+  "pots": [
+    {
+      "id": 1,
+      "name": "Đất",
+      "sprite": "assets/pots/chau_01.png",
+      "effect": "none",
+      "color": "#b56f46",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": false
+    },
+    {
+      "id": 2,
+      "name": "Đồng",
+      "sprite": "assets/pots/chau_02.png",
+      "effect": "none",
+      "color": "#b7763c",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": false
+    },
+    {
+      "id": 3,
+      "name": "Bạc",
+      "sprite": "assets/pots/chau_03.png",
+      "effect": "none",
+      "color": "#b0bfce",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": false
+    },
+    {
+      "id": 4,
+      "name": "Vàng",
+      "sprite": "assets/pots/chau_04.png",
+      "effect": "none",
+      "color": "#efb340",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": false
+    },
+    {
+      "id": 5,
+      "name": "Pha Lê",
+      "sprite": "assets/pots/chau_05.png",
+      "effect": "crystal-shimmer",
+      "color": "#a760f3",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": true
+    },
+    {
+      "id": 6,
+      "name": "Kim Cương",
+      "sprite": "assets/pots/chau_06.png",
+      "effect": "diamond-glint",
+      "color": "#52bdfa",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": true
+    },
+    {
+      "id": 7,
+      "name": "Hồng Ngọc",
+      "sprite": "assets/pots/chau_07.png",
+      "effect": "ruby-pulse",
+      "color": "#ee4966",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": true
+    },
+    {
+      "id": 8,
+      "name": "Ngọc Xanh Biển",
+      "sprite": "assets/pots/chau_08.png",
+      "effect": "ocean-sparkle",
+      "color": "#25d6c4",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": true
+    },
+    {
+      "id": 9,
+      "name": "Ốc Vàng",
+      "sprite": "assets/pots/chau_09.png",
+      "effect": "pearl-halo",
+      "color": "#f4cc6c",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": true
+    },
+    {
+      "id": 10,
+      "name": "Xa-phia",
+      "sprite": "assets/pots/chau_10.png",
+      "effect": "sapphire-ring",
+      "color": "#2e84e9",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": true
+    },
+    {
+      "id": 11,
+      "name": "Thiên Nga",
+      "sprite": "assets/pots/chau_11.png",
+      "effect": "swan-mist",
+      "color": "#86d8fa",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": true
+    },
+    {
+      "id": 12,
+      "name": "Phượng Hoàng",
+      "sprite": "assets/pots/chau_12.png",
+      "effect": "phoenix-flames",
+      "color": "#ff823d",
+      "minStars": 1,
+      "maxStars": 10,
+      "staticPot": true,
+      "isAnimated": true
+    }
+  ]
+}
